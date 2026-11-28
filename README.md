@@ -77,5 +77,5 @@ Requests are limited to 8 per conversation and 30 per app process per minute, an
 - **Assistant:** handles conversation, coding, and web search in one mode. It tries the web first for every request, including coding and ordinary conversation, then uses the local model. Common credential patterns are redacted before processing. If search is unavailable or has no results, it explains that and answers from the local model; those answers may not include current information.
 - **RAG:** answers using passages retrieved from the uploaded file and displays those passages for checking.
 
-Search results help with current information but do not guarantee that generated code is correct or identical to an example. Check cited documentation and review code before using it. The model is small, so it may struggle with complex or lengthy tasks.
+Search results help with current information but do not guarantee that generated code is correct or identical to an example. Check cited documentation and review code before using it. The model is small, so it may struggle with complex or lengthy tasks!
 
